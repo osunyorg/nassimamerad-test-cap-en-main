@@ -68,4 +68,13 @@ items:
   descendants_targets: []
   path: "/posts"
   file: content/fr/posts/_index.html
+- title: Qui sommes-nous ?
+  slug: qui-sommes-nous
+  target: "/qui-sommes-nous/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/organizations"
+  file: content/fr/organizations/_index.html
 
