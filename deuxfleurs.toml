@@ -15,10 +15,22 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
+from = "/personnes/index.html"
+to = "/nos-formations-1/"
+
+[[redirects]]
 from = "/accueil/index.html"
 to = "/qui-sommes-nous/"
 
 [[redirects]]
+from = "/personnes/equipe-editoriale/index.html"
+to = "/nos-formations-1/notre-equipe/"
+
+[[redirects]]
 from = "/organisations/index.html"
 to = "/qui-sommes-nous/"
+
+[[redirects]]
+from = "/nos-formations-1/equipe-editoriale/index.html"
+to = "/nos-formations-1/notre-equipe/"
 
