@@ -15,10 +15,6 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
-from = "/personnes/index.html"
-to = "/nos-formations-1/"
-
-[[redirects]]
 from = "/accueil/index.html"
 to = "/qui-sommes-nous/"
 
