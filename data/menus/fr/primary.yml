@@ -12,8 +12,18 @@ items:
     target: "/nos-partenaires-et-clients/"
     kind: page
     new_tab: false
-    children: []
-    descendants_targets: []
+    children:
+    - title: Nos partenaires et clients
+      slug: nos-partenaires-et-clients
+      target: "/nos-partenaires-et-clients/"
+      kind: page
+      new_tab: false
+      children: []
+      descendants_targets: []
+      path: "/pages/nos-partenaires-et-clients"
+      file: content/fr/pages/nos-partenaires-et-clients/_index.html
+    descendants_targets:
+    - "/nos-partenaires-et-clients/"
     path: "/pages/nos-partenaires-et-clients"
     file: content/fr/pages/nos-partenaires-et-clients/_index.html
   descendants_targets:
