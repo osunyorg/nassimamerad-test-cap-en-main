@@ -15,6 +15,10 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
+from = "/nos-formations-1/accessibilite-en-formation-les-regles-de-base-2-1/index.html"
+to = "/nos-formations-1/copie-accessibilite-en-formation-les-regles-de-base/"
+
+[[redirects]]
 from = "/accueil/index.html"
 to = "/qui-sommes-nous/"
 
