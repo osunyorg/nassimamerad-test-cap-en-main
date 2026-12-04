@@ -1,6 +1,15 @@
 ---
 title: Menu principal
 items:
+- title: A propos de nous
+  slug: a-propos-de-nous
+  target: "/a-propos/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/a-propos"
+  file: content/fr/pages/a-propos/_index.html
 - title: Qui sommes-nous ?
   slug: qui-sommes-nous
   target: "/qui-sommes-nous/"
