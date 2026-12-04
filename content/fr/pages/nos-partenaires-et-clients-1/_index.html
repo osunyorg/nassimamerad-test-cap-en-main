@@ -9,7 +9,7 @@ breadcrumb_title: >-
 url: "/nos-partenaires-et-clients-1/"
 slug: "nos-partenaires-et-clients-1"
 date: 2026-12-03T09:13:08+01:00
-lastmod: 2026-12-04T10:23:38+01:00
+lastmod: 2026-12-04T10:27:15+01:00
 meta:
   hugo:
     permalink: "/nos-partenaires-et-clients-1/"
@@ -18,7 +18,7 @@ meta:
     slug: "nos-partenaires-et-clients-1"
   dates:
     created_at: 2026-12-03T09:10:44+01:00
-    updated_at: 2026-12-04T10:23:38+01:00
+    updated_at: 2026-12-04T10:27:15+01:00
     published_at: 2026-12-03T09:13:08+01:00
 search:
   id: "e8cc3bf8-6e95-41f4-86b4-3bd9790c83a2"
@@ -30,7 +30,7 @@ search:
     Nos partenaires et clients
 
   body: >-
-    <p>Les partenaires qui nous accompagnent </p>  <p> Ils nous ont fait confiance </p>
+    <p>Ils nous accompagnent  <br> Ils nous font confiance  </p>
 
 breadcrumbs:
   - title: >-
@@ -42,7 +42,7 @@ breadcrumbs:
 design:
   full_width: false
   toc:
-    present: false
+    present: true
     offcanvas: false
 
 
@@ -59,26 +59,39 @@ header_cta:
 
 
 contents_reading_time:
-  seconds: 3
+  seconds: 2
   text: >-
     moins d'une minute
 contents:
   - kind: block
-    template: organizations
+    template: title
     title: >-
-      Les partenaires qui nous accompagnent
+      Ils nous accompagnent
     slug: >-
-      les-partenaires-qui-nous-accompagnent
+      ils-nous-accompagnent
     ranks:
       base: 2
       self: 2
-      children: 3
     top:
       active: true
       title: 
         value: >-
-          Les partenaires qui nous accompagnent
+          Ils nous accompagnent
         heading: 2
+
+    data:
+      layout: collapsed
+
+
+  - kind: block
+    template: organizations
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
 
     data:
       layout: grid
@@ -91,7 +104,7 @@ contents:
         filters: false
 
       organizations:
-        - permalink: ""
+        - permalink: "/qui-sommes-nous/omnicite/"
           path: "/organizations/omnicite"
           slug: "omnicite"
           file: "content/fr/organizations/omnicite.html"
@@ -100,21 +113,34 @@ contents:
 
 
   - kind: block
-    template: organizations
+    template: title
     title: >-
-      Ils nous ont fait confiance
+      Ils nous font confiance
     slug: >-
-      ils-nous-ont-fait-confiance
+      ils-nous-font-confiance
     ranks:
       base: 2
       self: 2
-      children: 3
     top:
       active: true
       title: 
         value: >-
-          Ils nous ont fait confiance
+          Ils nous font confiance
         heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: organizations
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
 
     data:
       layout: grid
@@ -127,12 +153,12 @@ contents:
         filters: false
 
       organizations:
-        - permalink: ""
+        - permalink: "/qui-sommes-nous/femmes-pour-le-dire-femmes-pour-agir/"
           path: "/organizations/femmes-pour-le-dire-femmes-pour-agir"
           slug: "femmes-pour-le-dire-femmes-pour-agir"
           file: "content/fr/organizations/femmes-pour-le-dire-femmes-pour-agir.html"
 
-        - permalink: ""
+        - permalink: "/qui-sommes-nous/cnam/"
           path: "/organizations/cnam"
           slug: "cnam"
           file: "content/fr/organizations/cnam.html"
