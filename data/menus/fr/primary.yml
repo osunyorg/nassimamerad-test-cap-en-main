@@ -10,15 +10,6 @@ items:
   descendants_targets: []
   path: "/pages/a-propos"
   file: content/fr/pages/a-propos/_index.html
-- title: Qui sommes-nous ?
-  slug: qui-sommes-nous
-  target: "/qui-sommes-nous/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/organizations"
-  file: content/fr/organizations/_index.html
 - title: Nos formations
   slug: nos-formations
   target: "/nos-formations-1/"
