@@ -19,6 +19,10 @@ from = "/v2-nos-formations/index.html"
 to = "/contact/"
 
 [[redirects]]
+from = "/personnes/stephanie-dupre/index.html"
+to = "/nos-formations-1/stephanie-dupre/"
+
+[[redirects]]
 from = "/personnes/equipe-editoriale/index.html"
 to = "/nos-formations-1/notre-equipe/"
 
