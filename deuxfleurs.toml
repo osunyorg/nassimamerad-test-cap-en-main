@@ -31,6 +31,14 @@ from = "/organisations/index.html"
 to = "/qui-sommes-nous/"
 
 [[redirects]]
+from = "/nos-formations-1/copie-accessibilite-en-formation-les-regles-de-base/index.html"
+to = "/nos-formations-1/v2-accessibilite-en-formation-les-regles-de-base/"
+
+[[redirects]]
+from = "/nos-formations-1/accessibilite-en-formation-les-regles-de-base-2/index.html"
+to = "/nos-formations-1/v1-accessibilite-en-formation-les-regles-de-base-2/"
+
+[[redirects]]
 from = "/nos-formations-1/equipe-editoriale/index.html"
 to = "/nos-formations-1/notre-equipe/"
 
