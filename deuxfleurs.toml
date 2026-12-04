@@ -19,16 +19,8 @@ from = "/v2-nos-formations/index.html"
 to = "/contact/"
 
 [[redirects]]
-from = "/accueil/index.html"
-to = "/qui-sommes-nous/"
-
-[[redirects]]
 from = "/personnes/equipe-editoriale/index.html"
 to = "/nos-formations-1/notre-equipe/"
-
-[[redirects]]
-from = "/organisations/index.html"
-to = "/qui-sommes-nous/"
 
 [[redirects]]
 from = "/nos-formations-1/copie-accessibilite-en-formation-les-regles-de-base/index.html"
